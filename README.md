@@ -16,9 +16,10 @@ Filerna är skapade i [SolidCraft](https://solidcraft.app) (`.sc`).
 | Inställning | Värde |
 |-------------|-------|
 | Material | PETG |
+| Lagerhöjd | 0,2 mm |
 | Infill | 40 % |
 | Infillmönster | Gyroid |
 | Väggar | 4 |
 | Topplager | 4 |
 | Bottenlager | 4 |
-| Support | Tree support, Z-offset 2,6 mm |
+| Support | Tree support, first layer expansion 2,6 mm |
