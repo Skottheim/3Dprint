@@ -1,1 +1,6 @@
 *.bak
+*.FCBak
+
+# Inte uppladdat ännu
+/Raspberry PI Case/
+/RPi3B_Case.FCStd
