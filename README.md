@@ -10,3 +10,15 @@
 | `stång.sc` | Stång |
 
 Filerna är skapade i [SolidCraft](https://solidcraft.app) (`.sc`).
+
+## Utskriftsinställningar
+
+| Inställning | Värde |
+|-------------|-------|
+| Material | PETG |
+| Infill | 40 % |
+| Infillmönster | Gyroid |
+| Väggar | 4 |
+| Topplager | 4 |
+| Bottenlager | 4 |
+| Support | Tree support, Z-offset 2,6 mm |
